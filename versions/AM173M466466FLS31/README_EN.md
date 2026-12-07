@@ -45,6 +45,7 @@
 | ---- | ---- |
 | Datasheet | [`AM173M466466FLS31.pdf`](./datasheets/AM173M466466FLS31.pdf) |
 | CAD file | [`AM173Q466466FLS31.dwg`](./cad/AM173Q466466FLS31.dwg) |
+| Adapter materials | [`AM173Q466466FLS4模块V1.0.pdf`](./adapter/AM173Q466466FLS4%E6%A8%A1%E5%9D%97V1.0.pdf) |
 
 ## Repository layout
 
@@ -57,7 +58,8 @@ display-amoled-1.73inch-466x466/ # repo root (nav: ../../README_EN.md; sample pr
         ├── osptek.yml
         ├── images/
         ├── datasheets/       # product datasheet + driver/touch IC datasheets
-        └── cad/              # outline/cover CAD
+        ├── cad/              # outline/cover CAD
+        └── adapter/          # adapter board materials + photos
 ```
 
 ## Buy

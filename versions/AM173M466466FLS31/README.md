@@ -45,6 +45,7 @@
 | ---- | ---- |
 | 规格文档 | [`AM173M466466FLS31.pdf`](./datasheets/AM173M466466FLS31.pdf) |
 | CAD 图纸 | [`AM173Q466466FLS31.dwg`](./cad/AM173Q466466FLS31.dwg) |
+| 转接板资料 | [`AM173Q466466FLS4模块V1.0.pdf`](./adapter/AM173Q466466FLS4%E6%A8%A1%E5%9D%97V1.0.pdf) |
 
 ## 仓库结构
 
@@ -57,7 +58,8 @@ display-amoled-1.73inch-466x466/ # 仓库根（导航见 ../../README.md，示�
         ├── osptek.yml
         ├── images/
         ├── datasheets/       # 产品规格书 + 驱动/触摸 IC 数据手册
-        └── cad/              # 外形/盖板 CAD
+        ├── cad/              # 外形/盖板 CAD
+        └── adapter/          # 转接板资料 + 转接板图片
 ```
 
 ## 购买链接
