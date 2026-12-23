@@ -1,0 +1,12 @@
+version: "0.1.0"
+description: ESP32-S31 CO5300 QSPI AMOLED and CST820 touch bring-up.
+dependencies:
+  idf: ">=6.0"
+  espressif/esp_display_present:
+    version: "^1.1.2"
+    public: true
+  espressif/esp_lcd_touch:
+    version: "^1"
+    public: true
+  espressif/esp_lcd_co5300:
+    version: "2.0.*"
